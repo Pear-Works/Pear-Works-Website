@@ -69,6 +69,9 @@ a {
 .button:hover {
     background: #ddc295;
 }
+.button:empty {
+    display: none;
+}
 
 .grid {
     display: grid;
