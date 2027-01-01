@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eddy - Pear Works</title>
+    <link rel="icon" href="../assets/pearworks.png" type="image/png">
+    <link rel="stylesheet" href="../css/mainstyle.css">
+    <script src="../js/reel.js"></script>
+</head>
+<body>
+    <header>
+        <a href="main.html"><img src="../assets/pearworkslogoblack.png" alt="Pear Works"></a>
+        <nav>
+            <a href="main.html">Home</a>
+            <a href="eddy.html" aria-current="page">Eddy</a>
+            <a href="news.html">News</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Eddy</h1>
+        <p>Eddy is a metroidvania-style story game about overcoming mistakes and finding the joy in life.</p>
+        <p>Eddy will be 100% free forever, available on <a href="https://store.steampowered.com" target="_blank">Steam</a> soon!</p>
+        <p>We'll have a link to the Steam page here once the store page is live.</p>
+        <img src="../assets/eddy.png" alt="Placeholder">
+
+        <div class="reel">
+            <button class="arrow" onclick="slide(-1)" aria-label="Previous screenshot">&larr;</button>
+
+            <div id="screenshots" onscroll="trackSwipe(this)">
+                <button popovertarget="screenshot-1"><img src="../assets/eddy-1.png" alt="Placeholder"></button>
+                <div id="screenshot-1" popover>
+                    <button popovertarget="screenshot-1"><img src="../assets/eddy-1.png" alt="Placeholder"></button>
+                </div>
+
+                <button popovertarget="screenshot-2"><img src="../assets/eddy-2.png" alt="Placeholder"></button>
+                <div id="screenshot-2" popover>
+                    <button popovertarget="screenshot-2"><img src="../assets/eddy-2.png" alt="Placeholder"></button>
+                </div>
+
+                <button popovertarget="screenshot-3"><img src="../assets/eddy-3.png" alt="Placeholder"></button>
+                <div id="screenshot-3" popover>
+                    <button popovertarget="screenshot-3"><img src="../assets/eddy-3.png" alt="Placeholder"></button>
+                </div>
+
+                <button popovertarget="screenshot-4"><img src="../assets/eddy-4.png" alt="Placeholder"></button>
+                <div id="screenshot-4" popover>
+                    <button popovertarget="screenshot-4"><img src="../assets/eddy-4.png" alt="Placeholder"></button>
+                </div>
+
+                <button popovertarget="screenshot-5"><img src="../assets/eddy-5.png" alt="Placeholder"></button>
+                <div id="screenshot-5" popover>
+                    <button popovertarget="screenshot-5"><img src="../assets/eddy-5.png" alt="Placeholder"></button>
+                </div>
+
+                <button popovertarget="screenshot-6"><img src="../assets/eddy-6.png" alt="Placeholder"></button>
+                <div id="screenshot-6" popover>
+                    <button popovertarget="screenshot-6"><img src="../assets/eddy-6.png" alt="Placeholder"></button>
+                </div>
+            </div>
+
+            <button class="arrow" onclick="slide(1)" aria-label="Next screenshot">&rarr;</button>
+        </div>
+
+    </main>
+    <h2>Bounce, fling, and burst around in a handcrafted world. Uncover buried memories and confront the past in Eddy!</h2>
+    <div>
+        <h3>Welcome to Limbo</h3>
+        <p>A car comes swerving at you, and as you narrowly avoid it, your life flashes before your eyes.</p>
+        <p>Enter Limbo, the place between life and death. Here you'll meet strange characters and people who live in this realm who might be willing to give you a hand or two with your predicament.</p>
+        <h3>A Buried Past</h3>
+        <p>As you explore, you'll uncover some buried memories that you don't quite want to remember, but that you'll face anyways. And with each memory comes a new lesson learned, a new tool to use.</p>
+        <p>As you gain more abilities, you just might be able to figure out how to get back to Earth... if you even want to.</p>
+        <h3>Uncovering Story</h3>
+        <p>What happened to you in your past? Why don't you want to go back? Why does Gramps love eating his hot chocolate?</p>
+        <p>Find out these and more in Eddy, free forever on Steam!</p>
+    </div>
+
+    <footer>
+        <p>© Pear Works 2027</p>
+        <p><a href="https://www.youtube.com/@pearworkseddy" target="_blank">YouTube</a></p>
+        <p><a href="https://discord.gg/fNUp3cnyDj" target="_blank">Discord</a></p>
+    </footer>
+</body>
+</html>
